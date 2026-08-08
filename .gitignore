@@ -1,0 +1,47 @@
+# Compiled class files
+*.class
+target/
+bin/
+build/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+out/
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+dependency-reduced-pom.xml
+
+# Logs & reports
+*.log
+logs/
+test-output/
+cucumber-reports/
+screenshots/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Drivers (WebDriverManager caches them)
+*.exe
+chromedriver*
+edgedriver*
+msedgedriver*
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+!**/src/**/*.zip
